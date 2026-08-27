@@ -1,6 +1,6 @@
 ### 🖋️ About Me
 
-Frontend Developer with 4+ years of experience building scalable web applications used by millions of users. Specialized in React and TypeScript ecosystems, with strong expertise in frontend architecture, design systems, and performance optimization. Proven track record of improving system reliability, deployment pipelines, and developer productivity in large-scale environments.
+Frontend Developer with 6+ years of experience building scalable web applications used by millions of users. Specialized in the React and TypeScript ecosystem, with strong expertise in frontend architecture, design systems, and performance optimization. Experienced in improving application performance, enhancing user experience, and contributing to deployment pipelines in large-scale environments. Passionate about learning new technologies, solving challenging problems, and continuously improving my skills.
 
 ### 🛠️ My Skills
 
