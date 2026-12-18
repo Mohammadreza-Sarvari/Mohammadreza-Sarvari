@@ -62,7 +62,7 @@ system reliability, deployment pipelines, and developer productivity in large-sc
     <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" style="transform: scale(1.2); transform-origin: left center;">
     <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white" alt="Storybook" style="transform: scale(1.2); transform-origin: left center;">
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma" style="transform: scale(1.2); transform-origin: left center;">
-    <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira" style="transform: scale(1.2); transform-origin: left center;">
+    <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira" style="transform: scale(2); transform-origin: left center;">
   </details>
 </section>
 
