@@ -33,12 +33,12 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 
 ![Visitor Badge](https://komarev.com/ghpvc/?username=Mohammadreza-Sarvari&style=flat-square)
 
-<table>
+<table width="100%">
   <tr>
-    <td>
+    <td width="50%">
       <img src="https://github-readme-stats.vercel.app/api?username=Mohammadreza-Sarvari&show_icons=true&theme=transparent&hide_border=true" />
     </td>
-    <td>
+    <td width="50%">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadreza-Sarvari&layout=compact&theme=transparent&hide_border=true" />
     </td>
   </tr>
