@@ -48,6 +48,15 @@ Frontend Developer with 7+ years of experience building scalable web application
 </details>
 
 <details open>
+<summary><b>Testing</b></summary>
+<br>
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+
+</details>
+
+<details open>
 <summary><b>Tools & Infrastructure</b></summary>
 <br>
 
