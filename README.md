@@ -3,30 +3,55 @@
 
 Frontend Developer with 7+ years of experience building scalable web applications used by millions of users. Specialized in React and TypeScript ecosystems, with strong expertise in frontend architecture, design systems, and performance optimization. Experienced in improving system reliability, deployment pipelines, and developer productivity in large-scale environments.
 
-### 🛠️ My Skills
+## 🛠️ Technical Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Emotion](https://img.shields.io/badge/Emotion-DB7093?style=flat&logo=emotion&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=flat&logo=mui&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=react-query&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-00599C?style=flat&logo=api&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile-blueviolet?style=flat&logo=agile&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-blue?style=flat&logo=scrum&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+<details open>
+<summary><b>Programming Languages</b></summary>
+<br>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292F?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=3776AB)
+![Go](https://img.shields.io/badge/Go-24292F?style=flat-square&logo=go&logoColor=00ADD8)
+
+</details>
+
+<details open>
+<summary><b>Frontend Development</b></summary>
+<br>
+
+![React](https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-24292F?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![HTML5](https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-24292F?style=flat-square&logo=css3&logoColor=1572B6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-24292F?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Emotion](https://img.shields.io/badge/Emotion-24292F?style=flat-square&logo=emotion&logoColor=DB7093)
+![Material UI](https://img.shields.io/badge/Material_UI-24292F?style=flat-square&logo=mui&logoColor=007FFF)
+
+</details>
+
+<details open>
+<summary><b>State Management & Data</b></summary>
+<br>
+
+![Redux](https://img.shields.io/badge/Redux-24292F?style=flat-square&logo=redux&logoColor=764ABC)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-24292F?style=flat-square&logo=reactquery&logoColor=FF4154)
+![REST API](https://img.shields.io/badge/REST_API-24292F?style=flat-square&logo=fastapi&logoColor=FFFFFF)
+
+</details>
+
+<details open>
+<summary><b>Tools & Infrastructure</b></summary>
+<br>
+
+![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2496ED)
+![Storybook](https://img.shields.io/badge/Storybook-24292F?style=flat-square&logo=storybook&logoColor=FF4785)
+![Figma](https://img.shields.io/badge/Figma-24292F?style=flat-square&logo=figma&logoColor=F24E1E)
+![Jira](https://img.shields.io/badge/Jira-24292F?style=flat-square&logo=jira&logoColor=0052CC)
+
+</details>
 
 ---
 
