@@ -55,6 +55,8 @@ Frontend Developer with 7+ years of experience building scalable web application
 
 ---
 
+![Visitor Badge](https://komarev.com/ghpvc/?username=Mohammadreza-Sarvari&style=flat-square)
+
 ### 📊 GitHub Statistics
 
 <div align="center">
@@ -74,7 +76,5 @@ Frontend Developer with 7+ years of experience building scalable web application
 <img src="https://streak-stats.demolab.com?user=Mohammadreza-Sarvari&theme=transparent&hide_border=true" width="70%" />
 
 <br/><br/>
-
-![Visitor Badge](https://komarev.com/ghpvc/?username=Mohammadreza-Sarvari&style=flat-square)
 
 </div>
