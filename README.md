@@ -36,10 +36,10 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Mohammadreza-Sarvari&show_icons=true&theme=transparent" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Mohammadreza-Sarvari&show_icons=true&theme=transparent&hide_border=true" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadreza-Sarvari&layout=compact&theme=transparent" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadreza-Sarvari&layout=compact&theme=transparent&hide_border=true" />
     </td>
   </tr>
 </table>
