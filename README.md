@@ -60,12 +60,12 @@ Frontend Developer with 7+ years of experience building scalable web application
 <summary><b>Tools & Infrastructure</b></summary>
 <br>
 
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=FFFFFF)
-![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2496ED)
-![Storybook](https://img.shields.io/badge/Storybook-24292F?style=flat-square&logo=storybook&logoColor=FF4785)
-![Figma](https://img.shields.io/badge/Figma-24292F?style=flat-square&logo=figma&logoColor=F24E1E)
-![Jira](https://img.shields.io/badge/Jira-24292F?style=flat-square&logo=jira&logoColor=0052CC)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
 </details>
 
