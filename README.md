@@ -1,9 +1,11 @@
+<div align="center">
 <img
   src="./assets/coding.gif"
-  width="400"
+  width="500"
   alt="Coding animation"
 />
-
+</div>
+  
 ### 🖋️ About Me
 
 Frontend Developer with 7+ years of experience building scalable web applications used by millions of users. Specialized in React and TypeScript ecosystems, with strong expertise in frontend architecture, design systems, and performance optimization. Experienced in improving system reliability, deployment pipelines, and developer productivity in large-scale environments.
