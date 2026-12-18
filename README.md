@@ -72,7 +72,7 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 <img
   src="https://komarev.com/ghpvc/?username=Mohammadreza-Sarvari&style=flat"
   alt="Visitor Badge"
-  style="height: 30px; width: 120px;"
+  style="height: 30px; width: 120px; object-fit: contain;"
 />
 
 ---
