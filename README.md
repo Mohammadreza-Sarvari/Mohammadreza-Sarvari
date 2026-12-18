@@ -1,3 +1,8 @@
+<img
+  src="./assets/coding.gif"
+  width="400"
+  alt="Coding animation"
+/>
 
 ### 🖋️ About Me
 
