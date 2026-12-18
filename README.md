@@ -68,7 +68,12 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 
 ---
 
-![Visitor Badge](https://komarev.com/ghpvc/?username=Mohammadreza-Sarvari&style=flat-square)
+<img
+  src="https://komarev.com/ghpvc/?username=Mohammadreza-Sarvari&style=flat-square"
+  alt="Visitor Badge"
+/>
+
+---
 
 ### 📊 GitHub Statistics
 
