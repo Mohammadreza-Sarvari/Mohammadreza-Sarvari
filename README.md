@@ -1,9 +1,14 @@
 ### 🖋️ About Me
 
-Frontend Developer with 6+ years of experience building scalable web applications used by millions of users. Specialized in the React and TypeScript ecosystem, with strong expertise in frontend architecture, design systems, and performance optimization. Experienced in improving application performance, enhancing user experience, and contributing to deployment pipelines in large-scale environments. Passionate about learning new technologies, solving challenging problems, and continuously improving my skills.
+Senior Frontend Developer with 7+ years of experience building scalable web applications used by
+millions of users. Specialized in React and TypeScript ecosystems, with strong expertise in
+frontend architecture, design systems, and performance optimization. Experienced in improving
+system reliability, deployment pipelines, and developer productivity in large-scale environments. 
 
 ### 🛠️ My Skills
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
