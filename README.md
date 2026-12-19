@@ -71,10 +71,10 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 
 <p align="left">
   <a href="mailto:mr.sarvari1377@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&style=flat" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/mohammadreza-sarvari/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&style=flat" alt="LinkedIn" />
   </a>
 </p>
 
