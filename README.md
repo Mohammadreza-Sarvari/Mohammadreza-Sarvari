@@ -70,10 +70,10 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 <h3>🌐 Social</h3>
 
 <p align="left">
-  <a href="mailto:mr.sarvari1377@gmail.com">
+  <a href="mailto:mr.sarvari1377@gmail.com" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&style=flat" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/mohammadreza-sarvari/">
+  <a href="https://www.linkedin.com/in/mohammadreza-sarvari/" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&style=flat" alt="LinkedIn" />
   </a>
 </p>
