@@ -98,7 +98,7 @@ system reliability, deployment pipelines, and developer productivity in large-sc
 <img src="https://github-readme-stats.vercel.app/api?username=Mohammadreza-Sarvari&show_icons=true&theme=transparent&hide_border=true" width="100%" />
 </td>
 <td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadreza-Sarvari&layout=compact&theme=transparent&hide_border=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammadreza-Sarvari&layout=compact&langs_count=8&theme=transparent&hide_border=true" width="100%" />
 </td>
 </tr>
 </table>
