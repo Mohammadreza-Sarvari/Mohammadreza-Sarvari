@@ -50,7 +50,9 @@ system reliability, deployment pipelines, and developer productivity in large-sc
   <details open>
     <summary><strong>Testing</strong></summary>
     <br>
+    <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white" alt="Vitest">
     <img src="https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white" alt="Jest">
+    <img src="https://img.shields.io/badge/Cypress-69D3A7?style=flat&logo=cypress&logoColor=black" alt="Cypress">
     <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white" alt="Playwright">
   </details>
 
